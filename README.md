@@ -15,7 +15,6 @@ This project analyzes NBA 2024 shot data to answer questions such as:
 
 The project demonstrates an end-to-end workflow including **data cleaning, feature engineering, statistical analysis, and visualization**.
 
----
 
 ## Data
 - **Source:** `NBA_2024_Shots.csv` (local file in the repo)  
@@ -27,7 +26,6 @@ The project demonstrates an end-to-end workflow including **data cleaning, featu
   - `SHOT_MADE` – Boolean indicating if the shot was made
   - `ZONE_NAME` – Location of the shot
 
----
 
 ## Dependencies
 - Python 3.x
